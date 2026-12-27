@@ -1,0 +1,38 @@
+[
+  {
+    "id": "T01",
+    "question": "What is the minimum balance requirement for a FinBase Digital Savings Account?",
+    "expected_answer": "The FinBase Digital Savings Account has no minimum average balance requirement and zero penalty for maintaining a zero balance.",
+    "expected_document": "saving_account.pdf"
+  },
+  {
+    "id": "T02",
+    "question": "What is the refund timeline for failed UPI transactions?",
+    "expected_answer": "Failed UPI transactions where money was deducted are automatically refunded within T+2 business days.",
+    "expected_document": "payments_upi.pdf"
+  },
+  {
+    "id": "T03",
+    "question": "What should I do if my credit card is lost?",
+    "expected_answer": "The customer should immediately block the lost credit card using the available FinBase blocking channels.",
+    "expected_document": "credit_cards.pdf"
+  },
+  {
+    "id": "T04",
+    "question": "What documents are required for KYC verification?",
+    "expected_answer": "The required KYC documents should be identified from the FinBase KYC policy.",
+    "expected_document": "kyc_security.pdf"
+  },
+  {
+    "id": "T05",
+    "question": "What are the eligibility requirements for a FinBase personal loan?",
+    "expected_answer": "The eligibility requirements should be identified from the FinBase personal loan policy.",
+    "expected_document": "personal_loan.pdf"
+  },
+  {
+    "id": "T06",
+    "question": "Does FinBase offer cryptocurrency savings accounts?",
+    "expected_answer": "I could not find this information in the provided knowledge base.",
+    "expected_document": null
+  }
+]

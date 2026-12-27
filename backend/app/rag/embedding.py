@@ -9,9 +9,9 @@ import numpy as np
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 
 def load_embedding_model():
+    from sentence_transformers import SentenceTransformer
     model = SentenceTransformer(MODEL_NAME)
     return model
-
 
 
 def generate_embeddings(chunks, model):
